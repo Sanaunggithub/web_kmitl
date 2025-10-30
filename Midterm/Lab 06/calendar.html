@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar</title>
+    <style>
+        body{
+            text-align: center;
+        }
+    </style>
+    
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th colspan="7">August 2025</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+            <tr>
+                <td>Mo</td>
+                <td>Tu</td>
+                <td>We</td>
+                <td>Th</td>
+                <td>Fr</td>
+                <td>Sa</td>
+                <td>Su</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+<script>
+    const tbody = document.getElementById('tbody')
+    const firstDay = new Date(2025, 7, 1); // month 0-index based. 7 means August
+    const startDay = firstDay.getDay(); // 5
+    const daysInMonth = new Date(2025, 7 + 1, 0).getDate(); // Month = September, 0 means the day before September 1st -> August 31
+    
+    let day = 1;
+
+    for(let week = 1 ; week <= 6; week++){
+        let tr = document.createElement('tr');
+        
+        for (let d = 1; d <= 7; d++) {
+            let td = document.createElement('td')
+            
+            // Empty if before month starts or after it ends
+            if ((week === 1 && d < startDay) || day > daysInMonth) {
+                    td.textContent = '';
+            } else {
+                td.textContent = day;
+                day++;
+            }
+            
+            tr.appendChild(td);
+        }
+
+    tbody.appendChild(tr);
+    if (day > daysInMonth) break;
+    }
+</script>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <style>
+        table{
+            border: 1px solid black;
+            border-collapse: collapse;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <td>
+                <a href="#" id="down"><img src="india.png" width="20"></a>
+            </td>
+            <td rowspan="2" style="text-align: center;" id="data">3</td>
+            <td>
+                <a href="#" id="up"><img src="india.png" width="20"></a>
+            </td>
+        </tr>  
+        <tr>
+            <td>down</td>
+            <td>up</td>
+        </tr>
+    </table>
+</body>
+<script>
+    const data = document.getElementById('data')
+    const up = document.getElementById('up')
+    const down = document.getElementById('down')
+
+    up.addEventListener('click', (e) =>{
+        e.preventDefault()
+        let number = Number(data.textContent)
+
+        if(number >= 10){
+            number = 1;
+        }
+        else{
+            number++
+        }
+        data.textContent = String(number)
+    })
+
+    down.addEventListener('click', (e) => {
+        e.preventDefault()
+        let number = Number(data.textContent)
+
+        if(number <= 1){
+            number = 10;
+        }
+        else{
+            number--
+        }
+        data.textContent = String(number)
+    })
+</script>
+</html>

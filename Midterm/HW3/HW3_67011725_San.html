@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transcript</title>
+
+    <style>
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+        border-left: 1px solid black;
+        border-right: 1px solid black;
+        padding: 6px;
+        text-align: center;
+        }
+
+        tr{
+            border-right: 1px solid black;
+        }
+        
+        tr:first-child th {
+        border-top: 1px solid black;
+        border-bottom: 1px solid black;
+        }
+
+        tr:last-child  {
+            border-bottom: 1px solid black;
+        }
+         
+        .credit-input {
+        width: 30px;
+        text-align: center;
+        margin: 0 auto;
+        display: block;
+        }
+        
+        .grade-input {
+        width: 25px;
+        text-align: center;
+        margin: 0 auto;
+        display: block;
+        }
+
+        .gpa-input {
+        width: 40px;
+        text-align: center;
+        margin: 0 5px;
+        padding: 2px;
+        }
+    
+        .course-input{
+            width: 60%;
+        }
+    </style>
+</head>
+<body>
+    <h3 style="text-align: center;">(Unofficial Transcript)</h3>
+    <p style="text-align: center;">School of Engineering</p>
+
+    <div style="display: inline-block; padding-right: 200px;">
+        <label><b><i>Name</i></b></label>
+        <input type="text" placeholder="Mr./Miss Nxxx Xxxxxxx"><br><br>
+
+        <label><b><i>Date of Birth</i></b></label>
+        <input type="date"><br><br>
+
+        <label><b><i>Date of Admission</i></b></label>
+        <input type="text" placeholder="20xx"><br><br>
+
+        <label><b><i>Degree</i></b></label>
+        <input type="text" placeholder="Bachelor of Engineering"><br><br>
+
+        <label><b><i>Major</i></b></label>
+        <input type="text" placeholder="Software Engineering"><br><br>
+    </div>
+        
+    <div style="display: inline-block; padding: 50px;">
+        <label><b><i>Student ID</i></b></label>
+        <input type="text" placeholder="65xxxxxx"><br><br>
+
+        <label><b><i>Date of Graduation</i></b></label>
+        <input type="text" placeholder="N/A"><br><br>
+    </div>
+
+    <div style="display: inline-block; margin-left: 300px;  border: 1px solid black; padding: 10px; width: 50px; height: 50px; text-align: center;">
+    Photo
+    </div>
+
+
+    <table>
+    <tr>
+        <th>COURSE TITLE</th>
+        <th>CREDIT</th>
+        <th>GRADE</th>
+        <th>COURSE TITLE</th>
+        <th>CREDIT</th>
+        <th>GRADE</th>
+    </tr>
+
+    <tr>
+        <th>Transfer Credit</th>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        
+    </tr>
+
+    <tr>           
+        <td>
+        <input type="text" placeholder="13006208"> 
+        <input type="text" class="course-input" placeholder="ACADEMIC ENGLISH 1">          
+        </td>
+        
+        <td>
+            <input type="text" placeholder="3" class="credit-input">             
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        
+        <td></td>
+        <td></td>
+    </tr>
+            
+    <tr>
+        <td>
+            <input type="text" placeholder="13006209"> 
+            <input type="text" class="course-input" placeholder="ACADEMIC ENGLISH 2">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+        
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td style="text-align: center;">GPA: <input type="text" placeholder="X.XX" class="gpa-input"></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <!--1st Semester, Year, 2021-2022 -->
+    <tr>
+        <th >1st Semester, Year, 2021-2022</th>        
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td>
+            <input type="text" placeholder="13006007"> 
+            <input type="text" class="course-input" placeholder="CALCULUS 1">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+        
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13006107"> 
+            <input type="text" class="course-input"  placeholder="INTRODUCTION TO COMPUTERS AND PROGRAMMING">            
+        </td>
+        <td>
+            <input type="text" placeholder="4" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13006108"> 
+            <input type="text" class="course-input" placeholder="BASIC ELECTRICITY AND ELECTRONICS">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13006108"> 
+            <input type="text" class="course-input" placeholder="INTRODUCTION TO LOGIC">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13016235"> 
+            <input type="text" class="course-input" placeholder="C PROGRAMMING">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13016236"> 
+            <input type="text" class="course-input" placeholder="C PROGRAMMING LABORATORY">            
+        </td>
+        <td>
+            <input type="text" placeholder="1" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td style="text-align: center;">GPS: <input type="text" placeholder="X.XX" class="gpa-input"> GPA: <input type="text" placeholder="X.XX" class="gpa-input"></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <!--2nd Semester, Year, 2022-2023 -->
+    <tr>
+        <th>2nd Semester, Year, 2021-2022</th> 
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>       
+    </tr>
+    <tr>
+        <td>
+            <input type="text" placeholder="13006008"> 
+            <input type="text" placeholder="CALCULUS 2">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+        
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13006303"> 
+            <input type="text" class="course-input" placeholder="CULTURAL STUDIES">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13016105"> 
+            <input type="text" class="course-input" placeholder="DISCRETE MATHEMATICS">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13016204"> 
+            <input type="text" class="course-input" placeholder="DIGITAL CIRCUIT AND LOGIC DESIGN">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+        
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13016205"> 
+            <input type="text" class="course-input" placeholder="DIGITAL CIRCUIT LABORATORY">            
+        </td>
+        <td>
+            <input type="text" placeholder="1" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13016209"> 
+            <input type="text" class="course-input" placeholder="OBJECT_ORIENTED CONCEPTS AND PROGRAMMING">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13016210"> 
+            <input type="text" class="course-input" placeholder="OBJECT_ORIENTED PROGRAMMING LABORATORY">            
+        </td>
+        <td>
+            <input type="text" placeholder="1" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td style="text-align: center;">GPS: <input type="text" placeholder="X.XX" class="gpa-input"> GPA: <input type="text" placeholder="X.XX" class="gpa-input"></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        
+    </tr>
+
+    <!--1st Semester, Year, 2022-2023 -->
+    <tr>
+        <th>1st Semester, Year, 2022-2023</th>  
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>     
+    </tr>
+    <tr>
+        <td>
+            <input type="text" placeholder="13006006"> 
+            <input type="text" placeholder="LINEAR ALGEBRA">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+        
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13006210"> 
+            <input type="text" class="course-input" placeholder="TECHNICAL WRITING">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13006403"> 
+            <input type="text" class="course-input" placeholder="BUSINESS ADMINISTRATION">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13006207"> 
+            <input type="text" class="course-input" placeholder="COMPUTER ORGANIZATION AND ASSEMBLY LANGUAGE">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13016208"> 
+            <input type="text" class="course-input" placeholder="COMPUTER ORGANIZATION AND ASSEMBLY LANGUAGE LABORATORY">            
+        </td>
+        <td>
+            <input type="text" placeholder="1" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="text" placeholder="13016212"> 
+            <input type="text" class="course-input" placeholder="DATA STRUCTURES AND ALGORITHMS">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>
+            <input type="text" placeholder="13016213"> 
+            <input type="text" class="course-input" placeholder="DATA STRUCTURES AND ALGORITHMS LABORATORY">            
+        </td>
+        <td>
+            <input type="text" placeholder="1" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>
+            <input type="text" placeholder="13016249"> 
+            <input type="text" class="course-input" placeholder="ADVANCED OBJECT_ORIENTED PROGRAMMING">            
+        </td>
+        <td>
+            <input type="text" placeholder="3" class="credit-input"> 
+            
+        </td>
+
+        <td>
+            <input type="text" placeholder="X" class="grade-input">
+        </td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td style="text-align: center;">
+            GPS: <input type="text" placeholder="X.XX" class="gpa-input"> 
+            GPA: <input type="text" placeholder="X.XX" class="gpa-input">
+        </td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <!-- Total Credits -->
+    <tr>
+        <td style="text-align: center;"> Total number of credits earned: <input type="text" placeholder="XX" class="gpa-input"></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    </table>
+    <input type="submit" style="float: right; float: right;
+            margin: 20px;
+            padding: 10px 20px; border-radius: 5px;" >
+</body>
+</html>

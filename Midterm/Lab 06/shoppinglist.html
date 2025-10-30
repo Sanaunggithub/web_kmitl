@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping List</title>
+    <style>
+        table{
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+<body>
+    <h1>Shopping List</h1>
+    <table border="1">
+        <thead>
+            <tr>          
+                <th>Item Name</th>
+                <th>Amount</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody id="body">
+            
+        </tbody>
+    </table>
+    <input type="reset" id="reset" value="Reset List">
+        <form>
+            <h3>Add Item</h3>
+            <label for="name">Name:</label>
+            <input type="text" id="name"><br>
+
+            <label for="amount">Amount:</label>
+            <input type="text" id="amount"><br>
+
+            <label for="price">Price:</label>
+            <input type="text" id="price"><br>
+
+            <button id="addBtn" type="button">Add</button>
+            <button id="clearBtn" type="button">Clear</button>
+        </form>
+</body>
+<script>
+    const addBtn = document.getElementById('addBtn')
+    const tbody = document.getElementById('body')
+    const resetBtn = document.getElementById('reset')
+    const clearBtn = document.getElementById('clearBtn')
+
+    addBtn.addEventListener('click', () => {
+        const name = document.getElementById('name')
+        const amount = document.getElementById('amount')
+        const price = document.getElementById('price')
+
+        let trow = document.createElement('tr')
+        let td1 = document.createElement('td')
+        let td2 = document.createElement('td')
+        let td3 = document.createElement('td')
+
+        td1.innerText = name.value
+        td2.innerText = amount.value
+        td3.innerText = price.value
+        
+        trow.appendChild(td1)
+        trow.appendChild(td2)
+        trow.appendChild(td3)
+        tbody.appendChild(trow)
+    })
+
+    clearBtn.addEventListener('click', () =>{
+        document.getElementById('name').value = ""
+        document.getElementById('amount').value = ""
+        document.getElementById('price').value = ""
+    })
+    resetBtn.addEventListener('click', () =>{
+        tbody.innerHTML = "" // reset
+    })
+</script>
+</html>

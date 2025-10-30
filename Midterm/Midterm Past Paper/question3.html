@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Score Board</title>
+    <style>
+        table{
+            border: 1px solid black;
+            border-collapse: collapse;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <td colspan="2" style="text-align: center;">Score Board</td>
+        </tr>
+        <tr>
+            <td>Team A</td>
+            <td>Team B</td>
+        </tr>
+        <tr>
+            <td id="tA">1</td>
+            <td id="tB">2</td>
+        </tr>
+        <tr>
+            <td>
+                <button id="teamA">+Goal</button>
+            </td>
+            <td>
+                <button id="teamB">+Goal</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <p id="result"></p>
+            </td>
+        </tr>
+    </table>
+</body>
+<script>
+    const teamA = document.getElementById('teamA')
+    const teamB = document.getElementById('teamB')
+
+    const tA = document.getElementById('tA')
+    const tB = document.getElementById('tB')
+
+    let tAgoal = 1, tBgoal = 2
+
+    const result = document.getElementById('result')
+
+    teamA.addEventListener('click', (e) => {
+        e.preventDefault()
+        
+        tAgoal = Number(tA.textContent) 
+        tAgoal++
+        tA.textContent = String(tAgoal)
+
+        showResult()
+    })
+    
+    teamB.addEventListener('click', (e) => {
+        e.preventDefault()
+        tBgoal = Number(tB.textContent)
+        tBgoal++
+        tB.textContent = String(tBgoal)
+        showResult()
+    })
+
+    function showResult() {
+        if(tAgoal > tBgoal){
+            result.textContent = "TeamA wins"
+        }
+
+        else if(tBgoal > tAgoal){
+            result.textContent = "TeamB wins"
+        }
+
+        else{
+            result.textContent = "They Both Draw"
+        }
+    }
+    showResult()
+
+</script>
+</html>

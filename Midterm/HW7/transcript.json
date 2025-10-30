@@ -1,0 +1,87 @@
+{
+    "student_name": "Mr. Name ForExample",
+    "date_of_birth": "January 8th 2003",
+    "student_id": "6501XXXX",
+    "date_of_admission": "2022",
+    "date_of_graduation": "N/A",
+    "degree": "Bachelor of Engineering",
+    "major": "Software Engineering",
+    "credit": {
+        "Year, 2022-2023" : {
+            "1st Semester" : [
+                {
+                    "name": "Introduction to Calculus",
+                    "subject_id": "01006710",
+                    "credit": "3",
+                    "grade": "A"
+                },
+                {
+                    "name": "Circuits and Electronics",
+                    "subject_id": "01286111",
+                    "credit": "4",
+                    "grade": "B"
+                },
+
+                {
+                    "name": "ELEMENTARY SYSTEMS PROGRAMMING",
+                    "subject_id": "01286120",
+                    "credit": "4",
+                    "grade": "B+"
+                },
+
+                {
+                    "name": "COMPUTER PROGRAMMING",
+                    "subject_id": "01286121",
+                    "credit": "4",
+                    "grade": "C+"
+                },
+
+                {
+                    "name": "INTRODUCTION TO LOGIC",
+                    "subject_id": "96642170",
+                    "credit": "3",
+                    "grade": "B"
+                }
+                
+            ],
+            "2nd Semester" : [
+                {
+                    "name": "Differential Equations",
+                    "subject_id": "01006717",
+                    "credit": "3",
+                    "grade": "A"
+                },
+                {
+                    "name": "DISCRETE MATHEMATICS",
+                    "subject_id": "01006718",
+                    "credit": "3",
+                    "grade": "B+"
+                },
+                {
+                    "name": "DIGITAL SYSTEM FUNDAMENTALS",
+                    "subject_id": "01286112",
+                    "credit": "4",
+                    "grade": "C+"
+                },
+                {
+                    "name": "OBJECT-ORIENTED PROGRAMMING",
+                    "subject_id": "01286131",
+                    "credit": "4",
+                    "grade": "B"
+                },
+                {
+                    "name": "INNOVATION UNBOXED",
+                    "subject_id": "96642017",
+                    "credit": "3",
+                    "grade": "A"
+                },
+                {
+                    "name": "ENGLISH FOR ACADEMIC PURPOSES",
+                    "subject_id": "96644011",
+                    "credit": "3",
+                    "grade": "A"
+                }
+            ]
+        }
+    }
+}

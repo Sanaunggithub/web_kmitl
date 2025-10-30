@@ -1,0 +1,12 @@
+*.docx
+*.png
+*.jpg
+*.pdf
+__pycache__
+env/
+*.jpeg
+venv/
+*.lock
+*.tmp
+*.index
+*.fs

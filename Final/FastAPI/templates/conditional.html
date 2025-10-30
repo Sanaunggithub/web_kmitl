@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Employee Details</h1>
+    <h2>Name: {{ data.get('name')}}</h2>
+    <h2>Salary: {{data.get('salary')}}</h2>
+    {% if data.get('salary') >= 25000 %}
+    <h2>Man you are rich</h2>
+    {% else %}
+    <h2>Don't worry You are gonna be rich Someday</h2>
+    {% endif %}
+</body>
+</html>
